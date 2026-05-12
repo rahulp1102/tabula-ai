@@ -1,3 +1,19 @@
+---
+title: Tabula AI
+emoji: 🚀
+colorFrom: blue
+colorTo: indigo
+sdk: streamlit
+sdk_version: "1.32.2"
+python_version: "3.10"
+app_file: app.py
+pinned: false
+---
+
+# Tabula AI
+
+End-to-end AutoML dashboard for tabular machine learning built with Streamlit.
+
 # Tabula AI
 
 End-to-end AutoML dashboard for tabular machine learning built with Streamlit.
