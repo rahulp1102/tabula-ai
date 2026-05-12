@@ -1,14 +1,15 @@
 ---
-title: Streamlit Template Space
+title: Tabula Ai
 emoji: 🚀
 colorFrom: red
 colorTo: red
 sdk: docker
 app_port: 8501
 tags:
-  - streamlit
+- streamlit
 pinned: false
-short_description: Streamlit template space
+short_description: End-to-end AutoML dashboard for tabular machine learning
+license: mit
 ---
 
 # Welcome to Streamlit!
